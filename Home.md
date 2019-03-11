@@ -1,0 +1,9 @@
+# Welcome to SplitPDF
+
+Do you scan reams of pages into one massive PDF document, which you then need to split into multiple files for e-mailing or storage?
+
+[Download SplitPDF today (Latest version: 2.5.6.0)](https://github.com/GrahamDo/SplitPdf/releases/tag/version-2.5.6.0)
+
+Click the above link and download the zip file. Extract that file into a directory of your choice. 
+
+The most simple use case is to split one or more PDF files. Using Windows Explorer, drag one or more PDF files onto the SplitPDF.exe file. The program will split create one PDF file per page in the source, and dump those files in the same folder as SplitPDF.exe.

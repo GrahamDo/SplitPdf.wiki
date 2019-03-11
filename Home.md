@@ -1,5 +1,7 @@
 # Welcome to SplitPDF
 
+![](https://raw.githubusercontent.com/GrahamDo/SplitPdf/master/wiki-images/homepage-screenshot.png)
+
 Do you scan reams of pages into one massive PDF document, which you then need to split into multiple files for e-mailing or storage?
 
 [Download SplitPDF today (Latest version: 2.5.6.0)](https://github.com/GrahamDo/SplitPdf/releases/tag/version-2.5.6.0)

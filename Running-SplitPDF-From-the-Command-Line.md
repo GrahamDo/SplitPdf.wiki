@@ -11,3 +11,5 @@ Here, you can merge multiple PDF files back into one, or perform a manual upgrad
 `SplitPDF.exe -m <File1> <File2> <...> <FileN> <OutputFile>`
 * Perform a manual upgade check:<br/>
 `SplitPDF.exe -uc`
+
+For more information about checking for upgrades and keeping SplitPDF up-to-date, click [here](https://github.com/GrahamDo/SplitPdf/wiki/Checking-for-Upgrades-to-SplitPDF).

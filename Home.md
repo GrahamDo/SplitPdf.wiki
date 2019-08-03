@@ -4,7 +4,7 @@
 
 Do you scan reams of pages into one massive PDF document, which you then need to split into multiple files for e-mailing or storage?
 
-[Download SplitPDF today (Latest version: 2.5.6.0)](https://github.com/GrahamDo/SplitPdf/releases/tag/version-2.5.6.0)
+[Download SplitPDF today (Latest version: 2.5.7.1)](https://github.com/GrahamDo/SplitPdf/releases/tag/version-2.5.7.1)
 
 Click the above link and download the zip file. Extract that file into a directory of your choice. 
 
